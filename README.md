@@ -19,38 +19,38 @@ Open to software development roles.
 <p><sub>Python · FastAPI · Streamlit · LightGBM · CatBoost · SHAP</sub></p>
 </td>
 <td width="50%" valign="top">
+<a href="https://github.com/Jujulka26/gitbus"><img src="images/gitbus.png" alt="GitBus" width="100%"></a>
+<h3><a href="https://github.com/Jujulka26/gitbus">GitBus</a></h3>
+<p>Live campus bus tracking with a web dashboard and two mobile apps. Team of six: I built the live map and got role-based access working.</p>
+<p><sub>Angular · Ionic · Spring Boot · PostgreSQL · Docker</sub></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://github.com/Jujulka26/k8s-devops-pipeline"><img src="images/k8s-devops-pipeline.png" alt="K8s DevOps Pipeline" width="100%"></a>
 <h3><a href="https://github.com/Jujulka26/k8s-devops-pipeline">K8s DevOps Pipeline</a></h3>
 <p>Tests, scans, builds and deploys a full-stack app to Google Kubernetes Engine, then monitors it.</p>
 <p><sub>Spring Boot · Angular · Docker · Terraform · GitHub Actions</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jujulka26/traffic-sign-detection-yolov8"><img src="images/traffic-sign-detection-yolov8.png" alt="Traffic Sign Detection" width="100%"></a>
 <h3><a href="https://github.com/Jujulka26/traffic-sign-detection-yolov8">Traffic Sign Detection</a></h3>
 <p>A desktop app that finds and names 58 kinds of traffic signs. 93.2% mAP50 on signs it was not trained on.</p>
 <p><sub>Python · YOLOv8 · PyTorch · OpenCV</sub></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jujulka26/pawpal"><img src="images/pawpal.png" alt="PawPal" width="100%"></a>
 <h3><a href="https://github.com/Jujulka26/pawpal">PawPal</a></h3>
 <p>A mobile app to adopt a pet, ask for help and donate, with its own API and sandbox payments.</p>
 <p><sub>Flutter · PHP · MariaDB · Billplz</sub></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/Jujulka26/neuro-nurture"><img src="images/neuro-nurture.png" alt="NeuroNurture" width="100%"></a>
 <h3><a href="https://github.com/Jujulka26/neuro-nurture">NeuroNurture</a></h3>
 <p>Learning games for children aged 5 to 8, with a progress dashboard for parents.</p>
 <p><sub>Flutter · Firebase</sub></p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/Jujulka26/network-status-dashboard"><img src="images/network-status-dashboard.png" alt="NetWatch" width="100%"></a>
-<h3><a href="https://github.com/Jujulka26/network-status-dashboard">NetWatch</a></h3>
-<p>An interface prototype that shows the health of a building's network, floor by floor. <a href="https://jujulka26.github.io/network-status-dashboard/">Live demo</a></p>
-<p><sub>Next.js · React · TypeScript · Tailwind CSS</sub></p>
 </td>
 </tr>
 </table>
